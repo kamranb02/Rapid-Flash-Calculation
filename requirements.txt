@@ -1,0 +1,6 @@
+numpy
+scipy
+pandas
+openpyxl
+matplotlib
+thermo   # optional, only for the independent cross-check (thermo_check.py)
